@@ -1,4 +1,4 @@
-# Web Programming In Class Programming(ICP) - 1
+# Web Programming- In Class Programming(ICP) - 1
 
 ***
 
@@ -8,8 +8,9 @@
 The below screen shots shows that VS Code was installed on my laptop:
 ![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/Image1.png?raw=true)
 
-2. Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub
+2. Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Created directories in local GitHub
 I already have an account on GitHub. Created a repository with the name "ICP-1".
+
 ![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/image7.png?raw=true)
 ![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/image8.png?raw=true)
 ![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/image9.png?raw=true)
