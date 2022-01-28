@@ -34,6 +34,53 @@ Created index.html file in source folder by using VS Code IDE and then committed
 ![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/image5.png?raw=true)
 
 
+5. Write about your repository in README.MD file
+In this step I wrote some stuff regarding the repository in README.MD file as shown in below screenshot
+
+![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/image12.png?raw=true)
+
+6. Create a wiki page for your first ICP1 and explain what you did in your first ICP (use the screenshots took in step3)
+In this step, created wiki page in the WebMobileProgramming repository for ICP 1. The wiki page which is displayed now is created.
+
+7. Create a branch for your repo and make a pull request
+* Created a branch for my repository from master branch, then pushed the created branch to remote repository.
+* Bellow are the screenshots for the above procedure.
+![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/image13.png?raw=true)
+
+Shifted to first_branch from main branch using git commands, below are the screenshots for the same.
+![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/image14.png?raw=true)
+
+Made some changes locally in the created branched, then pushed the changes and merged the changes to the master.
+
+![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/image15.png?raw=true)
+
+Created pull request
+![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/image16.png?raw=true)
+
+Merged pull request
+![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/image17.png?raw=true)
+
+8. Create an issue and describe your pull request
+
+created issue
+![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/image18.png?raw=true)
+
+9. Sync both local repositories with the source and documentation folders with the remote repository
+
+![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/image19.png?raw=true)
+![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/image20.png?raw=true)
+
+10.Fork any existing repository (Ex: https://github.com/angular/angular)
+
+![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/image21.png?raw=true)
+
+
+
+
+
+
+
+
 
 
 
