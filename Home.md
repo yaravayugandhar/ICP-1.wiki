@@ -23,7 +23,7 @@ Next I have cloned the repository into my local machine by using GitBash command
 
 Here I have copied some of the images into the Images folder in the local repository and then I have committed the changes and then pushed them to remote repository by using the GiTBash command prompt.
 
-![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/image10.png?raw=true)
+![](https://github.com/yaravayugandhar/ICP-1/blob/main/Images/Image10.png?raw=true)
 
 4. Create an HTML document named "index.html" and place it in the source folder
 Created index.html file in source folder by using VS Code IDE and then committed and pushed the changes to the remote repository.
